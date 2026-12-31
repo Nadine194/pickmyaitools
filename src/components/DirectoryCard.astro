@@ -1,0 +1,140 @@
+---
+import { taskLabels, platformLabels, type Tool } from '../lib/tools';
+
+interface Props {
+  tool: Tool;
+}
+const { tool } = Astro.props;
+const checked = new Date(tool.checked).toLocaleDateString('en-GB', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+const search = [
+  tool.name,
+  tool.oneLiner,
+  ...tool.tasks.map((t) => taskLabels[t]),
+  ...tool.platforms.map((p) => platformLabels[p]),
+]
+  .join(' ')
+  .toLowerCase();
+const many = tool.screenshots.length > 1;
+---
+
+<article
+  class="tool-card bg-slate-800/60 border border-white/15 rounded-2xl overflow-hidden flex flex-col"
+  id={tool.id}
+  data-tool
+  data-tasks={tool.tasks.join(' ')}
+  data-platforms={tool.platforms.join(' ')}
+  data-free={String(tool.freePlan)}
+  data-eu={String(tool.euBased)}
+  data-search={search}
+>
+  <div class="relative border-b border-white/10 bg-slate-900" data-gallery>
+    {
+      tool.screenshots.length > 0 ? (
+        <div
+          class="gallery flex overflow-x-auto snap-x snap-mandatory aspect-[8/5]"
+          tabindex={many ? 0 : undefined}
+          role={many ? 'group' : undefined}
+          aria-label={many ? `Screenshots of ${tool.name}` : undefined}
+        >
+          {tool.screenshots.map((src, i) => (
+            <img
+              src={src}
+              alt={`${tool.name} website, screenshot ${i + 1}`}
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full shrink-0 snap-start object-cover"
+            />
+          ))}
+        </div>
+      ) : (
+        <div class="aspect-[8/5] flex items-center justify-center text-center px-6">
+          <span class="font-serif-display text-4xl text-gray-100">{tool.name}</span>
+        </div>
+      )
+    }
+    {
+      many && (
+        <>
+          <button type="button" class="gallery-btn left-3" data-prev aria-label={`Previous screenshot of ${tool.name}`}>
+            ‹
+          </button>
+          <button type="button" class="gallery-btn right-3" data-next aria-label={`Next screenshot of ${tool.name}`}>
+            ›
+          </button>
+          <span class="absolute bottom-3 right-3 rounded-full bg-gray-900/80 px-2.5 py-1 text-xs text-gray-100" data-count>
+            1 / {tool.screenshots.length}
+          </span>
+        </>
+      )
+    }
+  </div>
+
+  <div class="p-6 flex flex-col flex-1">
+    <div class="flex items-start justify-between gap-3 mb-2">
+      <h3 class="text-xl font-medium text-gray-100 leading-snug">{tool.name}</h3>
+      <span class="shrink-0 rounded-full border border-white/15 px-2.5 py-1 text-xs text-gray-300">
+        {tool.tested ? 'Tested by Nadine' : 'Not tested yet'}
+      </span>
+    </div>
+    <p class="text-sm text-gray-300 leading-relaxed mb-4">{tool.oneLiner}</p>
+
+    <p class="text-gray-100 text-sm font-medium">
+      {tool.freePlan ? 'Free plan' : 'No free plan'} · {tool.price}
+    </p>
+    <p class="text-xs text-gray-400 mt-1 mb-4">
+      {tool.priceNote && `${tool.priceNote}. `}Price checked on {checked}{
+        tool.priceSource === 'secondary' && ' via search results, not on the official page'
+      }.
+    </p>
+
+    <ul class="text-sm space-y-1.5 mb-4">
+      {
+        tool.pros.map((p) => (
+          <li class="flex gap-2 text-gray-300">
+            <span class="text-emerald-300" aria-hidden="true">+</span>
+            <span><span class="sr-only">Plus: </span>{p}</span>
+          </li>
+        ))
+      }
+      {
+        tool.cons.map((c) => (
+          <li class="flex gap-2 text-gray-300">
+            <span class="text-amber-300" aria-hidden="true">−</span>
+            <span><span class="sr-only">Minus: </span>{c}</span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <p class="text-xs text-gray-400 leading-relaxed mb-5">
+      Works on {tool.platforms.map((p) => platformLabels[p]).join(', ')}<br />
+      Based in {tool.basedIn}
+    </p>
+
+    <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 text-sm">
+      <a
+        href={tool.affiliateUrl ?? tool.url}
+        target="_blank"
+        rel={tool.affiliateUrl ? 'nofollow sponsored noopener' : 'noopener'}
+        class="btn-primary-soft"
+      >
+        Visit {tool.name}
+      </a>
+      <a href={tool.pricingUrl} target="_blank" rel="noopener" class="link-soft">Pricing</a>
+      {
+        tool.trustpilot && (
+          <a href={`https://www.trustpilot.com/review/${tool.trustpilot}`} target="_blank" rel="nofollow noopener" class="link-soft">
+            Reviews on Trustpilot
+          </a>
+        )
+      }
+    </div>
+  </div>
+</article>

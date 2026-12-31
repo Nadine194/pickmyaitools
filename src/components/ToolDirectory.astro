@@ -1,0 +1,159 @@
+---
+import Layout from './Layout.astro';
+import DirectoryCard from './DirectoryCard.astro';
+import { tools, taskLabels, platformLabels, type View } from '../lib/tools';
+
+interface Props {
+  title: string;
+  description: string;
+  heading: string;
+  intro: string;
+  view?: View;
+}
+const { title, description, heading, intro, view } = Astro.props;
+
+const mobile = (t: (typeof tools)[number]) => t.platforms.includes('ios') || t.platforms.includes('android');
+const list = tools.filter((t) => !view || (view === 'apps' ? t.views.includes('apps') && mobile(t) : t.views.includes(view)));
+const tasks = Object.keys(taskLabels).filter((k) => list.some((t) => t.tasks.includes(k)));
+const platforms = Object.keys(platformLabels).filter((k) => list.some((t) => t.platforms.includes(k)));
+const tabs = [
+  { href: '/tools', label: 'All tools', view: undefined },
+  { href: '/tools/apps', label: 'Phone apps', view: 'apps' },
+  { href: '/tools/web', label: 'Web tools', view: 'web' },
+  { href: '/tools/office', label: 'For the office', view: 'office' },
+];
+---
+
+<Layout title={title} description={description}>
+  <div class="container-page pt-12 md:pt-16">
+    <h1 class="heading-1 mb-4">{heading}</h1>
+    <p class="body-lead mb-8">{intro}</p>
+
+    <nav aria-label="Tool categories" class="flex flex-wrap gap-2 mb-8">
+      {
+        tabs.map((t) => (
+          <a href={t.href} class="tab" aria-current={t.view === view ? 'page' : undefined}>
+            {t.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <form id="filters" class="card-soft mb-6 space-y-5" hidden>
+      <div class="grid gap-4 md:grid-cols-3">
+        <label class="text-sm text-gray-300">
+          Search
+          <input type="search" name="q" autocomplete="off" placeholder="Name or task" class="field" />
+        </label>
+        <label class="text-sm text-gray-300">
+          What do you want to do?
+          <select name="task" class="field">
+            <option value="">Anything</option>
+            {tasks.map((k) => <option value={k}>{taskLabels[k]}</option>)}
+          </select>
+        </label>
+        <label class="text-sm text-gray-300">
+          Works on
+          <select name="platform" class="field">
+            <option value="">Any device</option>
+            {platforms.map((k) => <option value={k}>{platformLabels[k]}</option>)}
+          </select>
+        </label>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-gray-300">
+        <label class="flex items-center gap-2"><input type="checkbox" name="free" class="check" /> Has a free plan</label>
+        <label class="flex items-center gap-2"><input type="checkbox" name="eu" class="check" /> Company based in the EU</label>
+        <button type="reset" class="link-soft">Clear filters</button>
+      </div>
+    </form>
+
+    <p id="count" class="text-sm text-gray-400 mb-6" aria-live="polite">{list.length} tools</p>
+
+    <h2 class="sr-only">Tools</h2>
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {list.map((tool) => <DirectoryCard tool={tool} />)}
+    </div>
+    <p id="empty" class="body-muted py-12" hidden>No tool here matches all of that. Remove a filter to see more.</p>
+
+    <section class="mt-16 max-w-3xl text-sm text-gray-400 leading-relaxed space-y-3">
+      <h2 class="heading-2">How this list works</h2>
+      <p>
+        The plus and minus points come from what each company publishes about its plans and privacy, not from hands-on
+        testing. Tools I have used myself carry the label "Tested by Nadine".
+      </p>
+      <p>
+        Prices were looked up from the Netherlands and can differ in your country, with or without tax. Always check the
+        price on the official site before you buy. "Based in the EU" says where the company is, not where your data is stored.
+      </p>
+      <p>
+        Product names and screenshots belong to their owners. Is something wrong or out of date? Email
+        <a href="mailto:nadine@pickmyaitools.com" class="link-soft">nadine@pickmyaitools.com</a>.
+      </p>
+    </section>
+  </div>
+</Layout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filters')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-tool]')];
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const empty = document.querySelector<HTMLElement>('#empty')!;
+  const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+
+  const params = new URLSearchParams(location.search);
+  for (const n of ['q', 'task', 'platform']) {
+    const el = field(n);
+    el.value = params.get(n) ?? '';
+    if (el instanceof HTMLSelectElement && el.selectedIndex < 0) el.value = '';
+  }
+  for (const n of ['free', 'eu']) field(n).checked = params.get(n) === '1';
+
+  function apply() {
+    const words = field('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+    const task = field('task').value;
+    const platform = field('platform').value;
+    const free = field('free').checked;
+    const eu = field('eu').checked;
+    let n = 0;
+    for (const c of cards) {
+      const d = c.dataset;
+      const show =
+        words.every((w) => d.search!.includes(w)) &&
+        (!task || d.tasks!.split(' ').includes(task)) &&
+        (!platform || d.platforms!.split(' ').includes(platform)) &&
+        (!free || d.free === 'true') &&
+        (!eu || d.eu === 'true');
+      c.hidden = !show;
+      if (show) n++;
+    }
+    count.textContent = `${n} ${n === 1 ? 'tool' : 'tools'}`;
+    empty.hidden = n > 0;
+
+    const next = new URLSearchParams();
+    for (const [k, v] of Object.entries({ q: field('q').value.trim(), task, platform, free: free ? '1' : '', eu: eu ? '1' : '' }))
+      if (v) next.set(k, v);
+    history.replaceState(null, '', `${location.pathname}${next.size ? `?${next}` : ''}${location.hash}`);
+  }
+
+  form.hidden = false;
+  form.addEventListener('input', apply);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('reset', () => setTimeout(apply));
+  apply();
+
+  for (const g of document.querySelectorAll<HTMLElement>('[data-gallery]')) {
+    const track = g.querySelector<HTMLElement>('.gallery');
+    const label = g.querySelector<HTMLElement>('[data-count]');
+    if (!track || !label) continue;
+    const total = track.children.length;
+    const index = () => Math.round(track.scrollLeft / track.clientWidth);
+    const go = (step: number) =>
+      track.scrollTo({
+        left: ((index() + step + total) % total) * track.clientWidth,
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      });
+    g.querySelector('[data-prev]')!.addEventListener('click', () => go(-1));
+    g.querySelector('[data-next]')!.addEventListener('click', () => go(1));
+    track.addEventListener('scroll', () => (label.textContent = `${index() + 1} / ${total}`), { passive: true });
+  }
+</script>

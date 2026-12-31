@@ -1,0 +1,1273 @@
+[
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "oneLiner": "Easy video editor for social media, with AI effects and captions.",
+    "url": "https://www.capcut.com/",
+    "pricingUrl": "https://www.capcut.com/pricing",
+    "views": [
+      "apps",
+      "web"
+    ],
+    "tasks": [
+      "video"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "€34.99/month (Pro)",
+    "priceNote": "US price is $19.99",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Singapore",
+    "euBased": false,
+    "trustpilot": "capcut.com",
+    "pros": [
+      "Free version for basic editing",
+      "Works on phone, desktop and web"
+    ],
+    "cons": [
+      "Owned by ByteDance, the company behind TikTok",
+      "Pro price differs a lot per country"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/capcut-1.webp",
+      "/tools/capcut-2.webp",
+      "/tools/capcut-3.webp"
+    ]
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "oneLiner": "AI assistant for writing, analysis, documents and coding.",
+    "url": "https://claude.ai/",
+    "pricingUrl": "https://claude.com/pricing",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "chat",
+      "write",
+      "research",
+      "code"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "From €18.15/month (Pro, billed yearly)",
+    "priceNote": "€21.78 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "claude.ai",
+    "pros": [
+      "Free plan includes web search and file creation",
+      "Makes documents, slides and spreadsheets",
+      "Works on web, desktop and mobile"
+    ],
+    "cons": [
+      "Usage limits reset every 5 hours and every week, also on Pro",
+      "Projects require a paid plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/claude-1.webp",
+      "/tools/claude-3.webp"
+    ]
+  },
+  {
+    "id": "deepl",
+    "name": "DeepL",
+    "oneLiner": "Translation for text and full documents.",
+    "url": "https://www.deepl.com/en/translator",
+    "pricingUrl": "https://www.deepl.com/en/pro",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "translate",
+      "write"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac",
+      "extension"
+    ],
+    "freePlan": true,
+    "price": "From €7.49/month (Individual, billed yearly)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Germany",
+    "euBased": true,
+    "trustpilot": "deepl.com",
+    "pros": [
+      "Free translator without a subscription",
+      "Made by a German company",
+      "Paid plans state: no data training"
+    ],
+    "cons": [
+      "The \"no data training\" promise is listed for paid plans",
+      "Individual plan includes only 3 file translations a month"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/deepl-1.webp",
+      "/tools/deepl-2.webp",
+      "/tools/deepl-3.webp"
+    ]
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "oneLiner": "Edit video and podcasts by editing the text transcript.",
+    "url": "https://www.descript.com/",
+    "pricingUrl": "https://www.descript.com/pricing",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "video",
+      "audio"
+    ],
+    "platforms": [
+      "web",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "From $16/month (Hobbyist, billed yearly)",
+    "priceNote": "$24 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "descript.com",
+    "pros": [
+      "Removes filler words and cleans up sound",
+      "Paid plans export without a watermark"
+    ],
+    "cons": [
+      "Free plan includes about 1 media hour a month",
+      "4K export starts at the Creator plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/descript-1.webp",
+      "/tools/descript-2.webp",
+      "/tools/descript-3.webp"
+    ]
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "oneLiner": "Natural-sounding AI voices for voice-overs, dubbing and audiobooks.",
+    "url": "https://elevenlabs.io/",
+    "pricingUrl": "https://elevenlabs.io/pricing",
+    "views": [
+      "apps",
+      "web"
+    ],
+    "tasks": [
+      "audio"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "From $6/month (Starter)",
+    "priceNote": "First month $1, offer ends 12 January",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "elevenlabs.io",
+    "pros": [
+      "Free plan with 10,000 credits a month",
+      "Low entry price"
+    ],
+    "cons": [
+      "Commercial use needs a paid plan",
+      "Usage is counted in credits, which run out"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/elevenlabs-1.webp",
+      "/tools/elevenlabs-3.webp"
+    ]
+  },
+  {
+    "id": "fireflies",
+    "name": "Fireflies",
+    "oneLiner": "Transcribes meetings and sends the summary to your other tools.",
+    "url": "https://fireflies.ai/",
+    "pricingUrl": "https://fireflies.ai/pricing",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "notes"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac",
+      "extension"
+    ],
+    "freePlan": true,
+    "price": "From $10/user/month (Pro, billed yearly)",
+    "priceNote": "$18 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "fireflies.ai",
+    "pros": [
+      "Transcribes in 100+ languages",
+      "States that it does not train AI on your meetings",
+      "Many integrations"
+    ],
+    "cons": [
+      "Free plan has limited AI summaries",
+      "Video recording needs a paid plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/fireflies-1.webp",
+      "/tools/fireflies-2.webp"
+    ]
+  },
+  {
+    "id": "notebooklm",
+    "name": "Gemini Notebook",
+    "oneLiner": "Ask questions about your own documents. Formerly called NotebookLM.",
+    "url": "https://notebook.google/",
+    "pricingUrl": "https://notebook.google/plans",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "research",
+      "notes"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "Free, higher limits from €4.99/month (Google AI Plus)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": null,
+    "pros": [
+      "Answers are based on the sources you add",
+      "Turns documents into audio overviews and slides",
+      "Google says personal data is not used for training unless you give feedback"
+    ],
+    "cons": [
+      "Free plan allows up to 50 sources per notebook",
+      "Paid tiers are only sold as part of a Google AI plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/notebooklm-1.webp",
+      "/tools/notebooklm-2.webp",
+      "/tools/notebooklm-3.webp"
+    ]
+  },
+  {
+    "id": "gemini",
+    "name": "Google Gemini",
+    "oneLiner": "Google's AI assistant, built into Gmail, Docs and other Google apps.",
+    "url": "https://gemini.google.com/",
+    "pricingUrl": "https://gemini.google/subscriptions/",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "chat",
+      "write",
+      "research",
+      "image"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "From €4.99/month (AI Plus) or €21.99/month (AI Pro)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "gemini.google.com",
+    "pros": [
+      "Free with a Google account, including Deep Research and image generation",
+      "Paid plans include extra cloud storage",
+      "Low entry price"
+    ],
+    "cons": [
+      "Gemini inside Gmail and Docs needs a paid plan",
+      "Usage limits depend on your plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/gemini-1.webp",
+      "/tools/gemini-2.webp",
+      "/tools/gemini-3.webp"
+    ]
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "oneLiner": "Checks spelling, grammar and tone wherever you type.",
+    "url": "https://www.grammarly.com/",
+    "pricingUrl": "https://www.grammarly.com/plans",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "write"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac",
+      "extension"
+    ],
+    "freePlan": true,
+    "price": "From €12/month (Pro)",
+    "priceNote": "Lowest advertised rate",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "grammarly.com",
+    "pros": [
+      "Free plan covers spelling and grammar",
+      "Works in browser, on desktop and on phones"
+    ],
+    "cons": [
+      "Full-sentence rewrites need Pro",
+      "Free plan is limited to 100 AI prompts"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/grammarly-1.webp"
+    ]
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "oneLiner": "AI notepad that turns your rough meeting notes into clean ones.",
+    "url": "https://www.granola.ai/",
+    "pricingUrl": "https://www.granola.ai/pricing",
+    "views": [
+      "apps",
+      "office"
+    ],
+    "tasks": [
+      "notes"
+    ],
+    "platforms": [
+      "windows",
+      "mac",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "$14/user/month (Business)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United Kingdom",
+    "euBased": false,
+    "trustpilot": "granola.ai",
+    "pros": [
+      "No bot joins your meeting",
+      "Free plan available",
+      "You can opt out of model training at any time"
+    ],
+    "cons": [
+      "Free plan shows only a limited meeting history",
+      "Training is opt-out, so check the setting yourself"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/granola-1.webp"
+    ]
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "oneLiner": "AI image generator and editor for designs and product visuals.",
+    "url": "https://ideogram.ai/",
+    "pricingUrl": "https://ideogram.ai/pricing/",
+    "views": [
+      "apps",
+      "web"
+    ],
+    "tasks": [
+      "image"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "freePlan": false,
+    "price": "Pay as you go from $10",
+    "priceNote": "Monthly plans also available",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Canada",
+    "euBased": false,
+    "trustpilot": "ideogram.ai",
+    "pros": [
+      "No subscription needed",
+      "Unused credits stay valid for a year"
+    ],
+    "cons": [
+      "Private images are listed as a feature of the monthly plans",
+      "Works with credits, and each AI model uses a different amount"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/ideogram-1.webp",
+      "/tools/ideogram-2.webp",
+      "/tools/ideogram-3.webp"
+    ]
+  },
+  {
+    "id": "jamie",
+    "name": "Jamie",
+    "oneLiner": "Meeting notes without a bot, for online and in-person meetings.",
+    "url": "https://www.meetjamie.ai/",
+    "pricingUrl": "https://www.meetjamie.ai/pricing",
+    "views": [
+      "apps",
+      "office"
+    ],
+    "tasks": [
+      "notes"
+    ],
+    "platforms": [
+      "windows",
+      "mac",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "From €21/month (Plus, billed yearly)",
+    "priceNote": "Pro is €39/month",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Germany",
+    "euBased": true,
+    "trustpilot": "meetjamie.ai",
+    "pros": [
+      "No bot joins your call",
+      "States that all customer data stays in Europe",
+      "States that it never trains models on your data"
+    ],
+    "cons": [
+      "Free plan: 10 notes a month, up to 30 minutes per meeting",
+      "More expensive than most note takers"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/jamie-1.webp",
+      "/tools/jamie-2.webp",
+      "/tools/jamie-3.webp"
+    ]
+  },
+  {
+    "id": "languagetool",
+    "name": "LanguageTool",
+    "oneLiner": "Grammar and style checker that works in many languages.",
+    "url": "https://languagetool.org/",
+    "pricingUrl": "https://languagetool.org/premium",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "write",
+      "translate"
+    ],
+    "platforms": [
+      "web",
+      "windows",
+      "mac",
+      "extension"
+    ],
+    "freePlan": true,
+    "price": "From €4.99/month (Premium, billed yearly)",
+    "priceNote": "€19.90 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Germany",
+    "euBased": true,
+    "trustpilot": "languagetool.org",
+    "pros": [
+      "Free version available",
+      "Yearly plan is one of the cheapest here",
+      "Prices shown include VAT"
+    ],
+    "cons": [
+      "Paying monthly costs about four times the yearly rate",
+      "Sentence rewriting without limits needs Premium"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/languagetool-1.webp",
+      "/tools/languagetool-2.webp",
+      "/tools/languagetool-3.webp"
+    ]
+  },
+  {
+    "id": "mailerlite",
+    "name": "MailerLite",
+    "oneLiner": "Email marketing with newsletters, automations and AI writing help.",
+    "url": "https://www.mailerlite.com/",
+    "pricingUrl": "https://www.mailerlite.com/pricing",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "email",
+      "write"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "freePlan": true,
+    "price": "From $10.80/month (Comfort, billed yearly)",
+    "priceNote": "$12 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States / Ireland",
+    "euBased": false,
+    "trustpilot": "mailerlite.com",
+    "pros": [
+      "Free plan for up to 250 subscribers",
+      "Landing pages and forms included for free"
+    ],
+    "cons": [
+      "Free plan stops at 2,500 emails a month",
+      "Price rises with your number of subscribers"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/mailerlite-1.webp",
+      "/tools/mailerlite-2.webp",
+      "/tools/mailerlite-3.webp"
+    ]
+  },
+  {
+    "id": "copilot",
+    "name": "Microsoft Copilot",
+    "oneLiner": "AI assistant inside Word, Excel, PowerPoint, Outlook and Teams.",
+    "url": "https://copilot.microsoft.com/",
+    "pricingUrl": "https://www.microsoft.com/en-us/copilot/pricing/business",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "chat",
+      "write",
+      "presentations"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows"
+    ],
+    "freePlan": true,
+    "price": "From $18/user/month (Copilot Business, billed yearly)",
+    "priceNote": "Temporary offer, normally $21",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "microsoft.com",
+    "pros": [
+      "Works inside the Office apps you may already use",
+      "Can use your own work files and mail as context",
+      "Business plan includes enterprise data protection"
+    ],
+    "cons": [
+      "Copilot Business does not include the Microsoft 365 apps themselves",
+      "Some advanced features are billed on usage"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/copilot-1.webp",
+      "/tools/copilot-2.webp",
+      "/tools/copilot-3.webp"
+    ]
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "oneLiner": "Notes, documents and projects in one place, with AI on top.",
+    "url": "https://www.notion.com/product/ai",
+    "pricingUrl": "https://www.notion.com/pricing",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "organize",
+      "notes",
+      "write"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "From €9.50/user/month (Plus)",
+    "priceNote": "Full AI needs Business at €19.50",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "notion.so",
+    "pros": [
+      "Free plan for personal use",
+      "States: no training on your data"
+    ],
+    "cons": [
+      "Free and Plus only include a trial of Notion AI",
+      "Notion Agent and meeting notes sit in the Business plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/notion-1.webp",
+      "/tools/notion-2.webp",
+      "/tools/notion-3.webp"
+    ]
+  },
+  {
+    "id": "otter",
+    "name": "Otter",
+    "oneLiner": "Live transcription and AI notes for meetings and interviews.",
+    "url": "https://otter.ai/",
+    "pricingUrl": "https://otter.ai/pricing",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "notes"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac",
+      "extension"
+    ],
+    "freePlan": true,
+    "price": "From $8.33/user/month (Pro, billed yearly)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "otter.ai",
+    "pros": [
+      "300 free transcription minutes a month",
+      "Identifies who is speaking",
+      "Works with Zoom, Teams and Google Meet"
+    ],
+    "cons": [
+      "Free plan allows only 3 file imports in total",
+      "Pro limits meetings to 90 minutes"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/otter-1.webp",
+      "/tools/otter-2.webp",
+      "/tools/otter-3.webp"
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "oneLiner": "AI search engine that answers questions with sources.",
+    "url": "https://www.perplexity.ai/",
+    "pricingUrl": "https://www.perplexity.ai/pro",
+    "views": [
+      "apps",
+      "web"
+    ],
+    "tasks": [
+      "research",
+      "chat"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "From $17/month (Pro, billed yearly)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "perplexity.ai",
+    "pros": [
+      "Shows sources with its answers",
+      "Lets you choose between several AI models on paid plans",
+      "Free version available"
+    ],
+    "cons": [
+      "The top plan is expensive at $167/month",
+      "The price shown requires paying a year up front"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/perplexity-1.webp"
+    ]
+  },
+  {
+    "id": "photoroom",
+    "name": "Photoroom",
+    "oneLiner": "Removes backgrounds and makes product photos for web shops.",
+    "url": "https://www.photoroom.com/",
+    "pricingUrl": "https://www.photoroom.com/pricing",
+    "views": [
+      "apps",
+      "web"
+    ],
+    "tasks": [
+      "image"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "freePlan": true,
+    "price": "From €5.99/month (Pro, billed yearly)",
+    "priceNote": "€9.99 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "France",
+    "euBased": true,
+    "trustpilot": "photoroom.com",
+    "pros": [
+      "Made by a French company",
+      "Apps for iPhone and Android",
+      "Yearly plan costs up to 46% less"
+    ],
+    "cons": [
+      "Video for ads is not included in Pro",
+      "Exports are capped per plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/photoroom-1.webp",
+      "/tools/photoroom-2.webp",
+      "/tools/photoroom-3.webp"
+    ]
+  },
+  {
+    "id": "synthesia",
+    "name": "Synthesia",
+    "oneLiner": "Makes training and explainer videos with AI presenters.",
+    "url": "https://www.synthesia.io/",
+    "pricingUrl": "https://www.synthesia.io/pricing",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "video"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "freePlan": true,
+    "price": "From €12/month (Starter, billed yearly)",
+    "priceNote": "€19 when billed monthly",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United Kingdom",
+    "euBased": false,
+    "trustpilot": "synthesia.io",
+    "pros": [
+      "No camera or actors needed",
+      "Free plan to try it",
+      "States that it offers EU data residency"
+    ],
+    "cons": [
+      "Free videos carry a watermark",
+      "Downloading your videos needs a paid plan"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/synthesia-1.webp",
+      "/tools/synthesia-2.webp",
+      "/tools/synthesia-3.webp"
+    ]
+  },
+  {
+    "id": "tidio",
+    "name": "Tidio",
+    "oneLiner": "Live chat and AI chatbot for small web shops.",
+    "url": "https://www.tidio.com/",
+    "pricingUrl": "https://www.tidio.com/pricing/",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "support"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "From €33/month (Starter with AI, billed yearly)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States / Poland",
+    "euBased": false,
+    "trustpilot": "tidio.com",
+    "pros": [
+      "AI answers routine questions and hands over to a person",
+      "Combines chat, email and social channels"
+    ],
+    "cons": [
+      "Starter covers only 50 conversations a month",
+      "Automation flows cost extra beyond the basics"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/tidio-1.webp",
+      "/tools/tidio-2.webp",
+      "/tools/tidio-3.webp"
+    ]
+  },
+  {
+    "id": "tldv",
+    "name": "tl;dv",
+    "oneLiner": "Records, transcribes and summarises your online meetings.",
+    "url": "https://tldv.io/",
+    "pricingUrl": "https://tldv.io/app/pricing/",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "notes"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac",
+      "extension"
+    ],
+    "freePlan": true,
+    "price": "From €18/user/month (Pro, billed yearly)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Germany",
+    "euBased": true,
+    "trustpilot": "tldv.io",
+    "pros": [
+      "Unlimited recordings and transcripts on the free plan",
+      "States that data is hosted and stored in the EU",
+      "Can ask participants for consent before recording"
+    ],
+    "cons": [
+      "Free plan includes AI notes for 10 meetings only",
+      "The price shown is the yearly rate"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/tldv-1.webp",
+      "/tools/tldv-2.webp",
+      "/tools/tldv-3.webp"
+    ]
+  },
+  {
+    "id": "mistral",
+    "name": "Vibe by Mistral",
+    "oneLiner": "European AI assistant for chat, search and coding. Formerly called Le Chat.",
+    "url": "https://mistral.ai/products/vibe/",
+    "pricingUrl": "https://mistral.ai/pricing/",
+    "views": [
+      "apps",
+      "web"
+    ],
+    "tasks": [
+      "chat",
+      "write",
+      "code"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "From $14.99/month (Pro)",
+    "priceNote": "Excluding taxes",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "France",
+    "euBased": true,
+    "trustpilot": "mistral.ai",
+    "pros": [
+      "Made by a French company",
+      "You can opt out of model training",
+      "Pro plan costs less than $15 a month"
+    ],
+    "cons": [
+      "Free plan limits messages and web searches",
+      "Prices are shown without tax"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/mistral-1.webp",
+      "/tools/mistral-2.webp",
+      "/tools/mistral-3.webp"
+    ]
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "oneLiner": "Connects your apps and automates repetitive work.",
+    "url": "https://zapier.com/",
+    "pricingUrl": "https://zapier.com/pricing",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "automate"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "freePlan": true,
+    "price": "From $19.99/month (Professional, billed yearly)",
+    "priceNote": "",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "zapier.com",
+    "pros": [
+      "Connects 10,000+ apps",
+      "Free plan with 100 tasks a month"
+    ],
+    "cons": [
+      "Free plan only allows two-step automations",
+      "Costs rise with the number of tasks"
+    ],
+    "tested": false,
+    "screenshots": [
+      "/tools/zapier-1.webp",
+      "/tools/zapier-2.webp",
+      "/tools/zapier-3.webp"
+    ]
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "oneLiner": "Design tool with templates and AI for images, slides and social posts.",
+    "url": "https://www.canva.com/",
+    "pricingUrl": "https://www.canva.com/pricing/",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "presentations",
+      "image",
+      "video"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "$18/month or $144/year (Pro)",
+    "priceNote": "US price",
+    "priceSource": "secondary",
+    "checked": "2026-12-31",
+    "basedIn": "Australia",
+    "euBased": false,
+    "trustpilot": "canva.com",
+    "pros": [
+      "Free version available",
+      "Templates for slides, social posts and video",
+      "Apps for phone and desktop"
+    ],
+    "cons": [
+      "Business plan costs $25 per person a month",
+      "Prices differ per country"
+    ],
+    "tested": false,
+    "screenshots": []
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "oneLiner": "All-round AI assistant for questions, writing, images and analysis.",
+    "url": "https://chatgpt.com/",
+    "pricingUrl": "https://chatgpt.com/pricing/",
+    "views": [
+      "apps",
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "chat",
+      "write",
+      "research",
+      "image"
+    ],
+    "platforms": [
+      "web",
+      "ios",
+      "android",
+      "windows",
+      "mac"
+    ],
+    "freePlan": true,
+    "price": "From $8/month (Go) or $20/month (Plus)",
+    "priceNote": "US price",
+    "priceSource": "secondary",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "openai.com",
+    "pros": [
+      "Free plan available",
+      "One tool for text, images and file analysis",
+      "Apps for phone and desktop"
+    ],
+    "cons": [
+      "Free plan has tighter limits on uploads, images and deep research",
+      "Plus is billed monthly only, no yearly discount"
+    ],
+    "tested": false,
+    "screenshots": []
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "oneLiner": "Turns a prompt or text into a presentation, document or web page.",
+    "url": "https://gamma.app/",
+    "pricingUrl": "https://gamma.app/pricing",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "presentations"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "freePlan": true,
+    "price": "From $9/month (Plus, billed yearly)",
+    "priceNote": "",
+    "priceSource": "secondary",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "gamma.app",
+    "pros": [
+      "Also makes documents and web pages",
+      "Free credits to try it"
+    ],
+    "cons": [
+      "Free credits are given once and do not refresh",
+      "Removing the Gamma branding needs a paid plan"
+    ],
+    "tested": false,
+    "screenshots": []
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "oneLiner": "Describe an app or website and it builds it for you.",
+    "url": "https://lovable.dev/",
+    "pricingUrl": "https://lovable.dev/pricing",
+    "views": [
+      "web"
+    ],
+    "tasks": [
+      "code"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "freePlan": true,
+    "price": "€25/month (Pro)",
+    "priceNote": "Includes 100 credits",
+    "priceSource": "official",
+    "checked": "2026-12-31",
+    "basedIn": "Sweden",
+    "euBased": true,
+    "trustpilot": "lovable.dev",
+    "pros": [
+      "Free plan, no credit card needed",
+      "Unlimited users on Pro",
+      "Made by a Swedish company"
+    ],
+    "cons": [
+      "Removing the Lovable badge needs a paid plan",
+      "Works with credits, so heavy use costs more"
+    ],
+    "tested": false,
+    "screenshots": []
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "oneLiner": "Visual builder for automations between apps.",
+    "url": "https://www.make.com/en",
+    "pricingUrl": "https://www.make.com/en/pricing",
+    "views": [
+      "web",
+      "office"
+    ],
+    "tasks": [
+      "automate"
+    ],
+    "platforms": [
+      "web",
+      "ios"
+    ],
+    "freePlan": true,
+    "price": "From $12/month (Core, billed yearly)",
+    "priceNote": "",
+    "priceSource": "secondary",
+    "checked": "2026-12-31",
+    "basedIn": "Czech Republic",
+    "euBased": true,
+    "trustpilot": "make.com",
+    "pros": [
+      "Free plan with 1,000 credits a month",
+      "Routers and filters included in the free plan",
+      "Made in the EU"
+    ],
+    "cons": [
+      "Usage is counted in credits",
+      "Free plan is limited to 2 active scenarios"
+    ],
+    "tested": false,
+    "screenshots": []
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "oneLiner": "AI image generator that you steer with text prompts.",
+    "url": "https://www.midjourney.com/",
+    "pricingUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+    "views": [
+      "web"
+    ],
+    "tasks": [
+      "image"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "freePlan": false,
+    "price": "From $10/month (Basic)",
+    "priceNote": "20% off when billed yearly",
+    "priceSource": "secondary",
+    "checked": "2026-12-31",
+    "basedIn": "United States",
+    "euBased": false,
+    "trustpilot": "midjourney.com",
+    "pros": [
+      "Low entry price",
+      "Four plans to choose from"
+    ],
+    "cons": [
+      "No free trial",
+      "Images are public unless you pay for Pro ($60) or Mega"
+    ],
+    "tested": false,
+    "screenshots": []
+  }
+]
